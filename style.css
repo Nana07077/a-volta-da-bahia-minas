@@ -777,3 +777,23 @@ h3 {
 .artist a:hover {
     color: #164b45;
 }
+
+
+
+
+
+.site-footer {
+    background: #173D3A;
+    color: #F3EBDD;
+    text-align: center;
+    padding: 30px 20px;
+    font-size: 14px;
+}
+
+.site-footer p {
+    margin: 6px 0;
+}
+
+.site-footer strong {
+    color: #D5C6A7;
+}
